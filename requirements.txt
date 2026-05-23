@@ -1,7 +1,8 @@
 streamlit
 PyPDF2
 joblib
-matplotlib
 numpy
-reportlab
+plotly
 scikit-learn
+reportlab
+bcrypt
